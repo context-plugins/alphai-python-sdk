@@ -1,0 +1,24 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Final, TypeAlias
+
+from ..core import ErrorMapper, RawError, decode_json
+from ..models.http_validation_error import HttpValidationError
+
+OauthRevokeOauthRevokePostErrorBody: TypeAlias = HttpValidationError | RawError
+
+
+@dataclass(frozen=True, slots=True)
+class _OauthRevokeOauthRevokePostError:
+    def map(self, status_code: int, content: bytes) -> OauthRevokeOauthRevokePostErrorBody:
+        match status_code:
+            case 422:
+                return decode_json[HttpValidationError](content)
+            case _:
+                return RawError(status_code, content)
+
+
+oauth_revoke_oauth_revoke_post_error_mapper: Final[
+    ErrorMapper[OauthRevokeOauthRevokePostErrorBody]
+] = _OauthRevokeOauthRevokePostError()
