@@ -2,7 +2,7 @@
 
 # Symbols — operations
 
-Accessor: `client.symbols` · Source: `alphaai/apis/symbols.py` · 10 operations
+Accessor: `client.symbols` · Source: `alphai/apis/symbols.py` · 10 operations
 
 Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omit what its invariants table covers and are otherwise self-contained, so chunk at block level. Signatures are the sync parsed spelling; the async and raw spellings take the same parameter names, the async ones typing `request_options` as `AsyncRequestOptionsOrDict` (see sdk-map.md). **Type sources** names the module declaring each type an operation mentions, so resolving a body, return or error payload is a lookup rather than a search; the runtime types `RawError` and `ApiResult` are excluded.
 
@@ -10,7 +10,6 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/symbols/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols(*, limit: int | None = None, offset: int | None = 0, search: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `limit` — query · `offset` — query · `search` — query
 - **Returns (parsed)**: `list[Symbol]`
@@ -20,15 +19,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Symbol` | `alphaai/models/symbol.py` |
-| `GetApiSymbolsErrorBody` | `alphaai/errors/get_api_symbols_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `Symbol` | `alphai/models/symbol.py` |
+| `GetApiSymbolsErrorBody` | `alphai/errors/get_api_symbols_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker
 
 - **Route**: `GET /api/symbols/{ticker}/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
@@ -39,15 +37,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Symbol` | `alphaai/models/symbol.py` |
-| `GetApiSymbolsByTickerErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `Symbol` | `alphai/models/symbol.py` |
+| `GetApiSymbolsByTickerErrorBody` | `alphai/errors/get_api_symbols_by_ticker_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_earnings
 
 - **Route**: `GET /api/symbols/{ticker}/earnings/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker_earnings(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
@@ -58,34 +55,32 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `TickerEarningsHistory` | `alphaai/models/ticker_earnings_history.py` |
-| `GetApiSymbolsByTickerEarningsErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_earnings_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `TickerEarningsHistory` | `alphai/models/ticker_earnings_history.py` |
+| `GetApiSymbolsByTickerEarningsErrorBody` | `alphai/errors/get_api_symbols_by_ticker_earnings_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_earnings_latest
 
 - **Route**: `GET /api/symbols/{ticker}/earnings/latest/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker_earnings_latest(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
-- **Returns (parsed)**: `ApiSymbolsEarningsLatestResponse`
-- **Returns (raw)**: `ApiResult[ApiSymbolsEarningsLatestResponse, GetApiSymbolsByTickerEarningsLatestErrorBody]`
+- **Returns (parsed)**: `LatestEarningsPointer`
+- **Returns (raw)**: `ApiResult[LatestEarningsPointer, GetApiSymbolsByTickerEarningsLatestErrorBody]`
 - **Error**: `GetApiSymbolsByTickerEarningsLatestErrorBody` — **Case A (typed)**
 - **Error arms**: `Error` [401, 429] · `RawError` [400, 404, anything unmapped]
 
 | Type | Source |
 | --- | --- |
-| `ApiSymbolsEarningsLatestResponse` | `alphaai/models/api_symbols_earnings_latest_response.py` |
-| `GetApiSymbolsByTickerEarningsLatestErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_earnings_latest_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `LatestEarningsPointer` | `alphai/models/latest_earnings_pointer.py` |
+| `GetApiSymbolsByTickerEarningsLatestErrorBody` | `alphai/errors/get_api_symbols_by_ticker_earnings_latest_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_insider_summary
 
 - **Route**: `GET /api/symbols/{ticker}/insider-summary/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker_insider_summary(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
@@ -96,16 +91,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `TickerInsiderSummary` | `alphaai/models/ticker_insider_summary.py` |
-| `GetApiSymbolsByTickerInsiderSummaryErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_insider_summary_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `TickerInsiderSummary` | `alphai/models/ticker_insider_summary.py` |
+| `GetApiSymbolsByTickerInsiderSummaryErrorBody` | `alphai/errors/get_api_symbols_by_ticker_insider_summary_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_insider_trades
 
 - **Route**: `GET /api/symbols/{ticker}/insider-trades/`
 - **Auth**: `api_key`
-- **Server**: `default`
-- **Signature**: `def get_api_symbols_by_ticker_insider_trades(ticker: str, *, side: Side2GetApiSymbolsByTickerInsiderTradesOrStr | None = None, cursor: str | None = None, page_size: int | None = 20, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def get_api_symbols_by_ticker_insider_trades(ticker: str, *, side: SideGetApiSymbolsByTickerInsiderTradesOrStr | None = SideGetApiSymbolsByTickerInsiderTrades.ALL, cursor: str | None = None, page_size: int | None = 20, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path · `side` — query · `cursor` — query · `page_size` — query
 - **Returns (parsed)**: `TickerInsiderTrades`
@@ -115,16 +109,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Side2GetApiSymbolsByTickerInsiderTradesOrStr` | `alphaai/models/enums/side2_get_api_symbols_by_ticker_insider_trades.py` |
-| `TickerInsiderTrades` | `alphaai/models/ticker_insider_trades.py` |
-| `GetApiSymbolsByTickerInsiderTradesErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_insider_trades_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `SideGetApiSymbolsByTickerInsiderTradesOrStr` | `alphai/models/enums/side_get_api_symbols_by_ticker_insider_trades.py` |
+| `TickerInsiderTrades` | `alphai/models/ticker_insider_trades.py` |
+| `GetApiSymbolsByTickerInsiderTradesErrorBody` | `alphai/errors/get_api_symbols_by_ticker_insider_trades_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_peers
 
 - **Route**: `GET /api/symbols/{ticker}/peers/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker_peers(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
@@ -135,15 +128,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `SymbolPeers` | `alphaai/models/symbol_peers.py` |
-| `GetApiSymbolsByTickerPeersErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_peers_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `SymbolPeers` | `alphai/models/symbol_peers.py` |
+| `GetApiSymbolsByTickerPeersErrorBody` | `alphai/errors/get_api_symbols_by_ticker_peers_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_by_ticker_sentiment_summary
 
 - **Route**: `GET /api/symbols/{ticker}/sentiment-summary/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_by_ticker_sentiment_summary(ticker: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `ticker`
 - **Params**: `ticker` — path
@@ -154,15 +146,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `TickerSentimentSummary` | `alphaai/models/ticker_sentiment_summary.py` |
-| `GetApiSymbolsByTickerSentimentSummaryErrorBody` | `alphaai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `TickerSentimentSummary` | `alphai/models/ticker_sentiment_summary.py` |
+| `GetApiSymbolsByTickerSentimentSummaryErrorBody` | `alphai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_directory
 
 - **Route**: `GET /api/symbols/directory/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_directory(*, request_options: RequestOptionsOrDict | None = None)`
 - **Returns (parsed)**: `SymbolDirectory`
 - **Returns (raw)**: `ApiResult[SymbolDirectory, GetApiSymbolsDirectoryErrorBody]`
@@ -171,15 +162,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `SymbolDirectory` | `alphaai/models/symbol_directory.py` |
-| `GetApiSymbolsDirectoryErrorBody` | `alphaai/errors/get_api_symbols_directory_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `SymbolDirectory` | `alphai/models/symbol_directory.py` |
+| `GetApiSymbolsDirectoryErrorBody` | `alphai/errors/get_api_symbols_directory_error.py` |
+| `Error` | `alphai/models/error.py` |
 
 ### client.symbols.get_api_symbols_sectors_by_slug
 
 - **Route**: `GET /api/symbols/sectors/{slug}/`
 - **Auth**: `api_key`
-- **Server**: `default`
 - **Signature**: `def get_api_symbols_sectors_by_slug(slug: str, *, page: int | None = 1, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `slug`
 - **Params**: `slug` — path · `page` — query
@@ -190,7 +180,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `SectorSymbols` | `alphaai/models/sector_symbols.py` |
-| `GetApiSymbolsSectorsBySlugErrorBody` | `alphaai/errors/get_api_symbols_sectors_by_slug_error.py` |
-| `Error` | `alphaai/models/error.py` |
+| `SectorSymbols` | `alphai/models/sector_symbols.py` |
+| `GetApiSymbolsSectorsBySlugErrorBody` | `alphai/errors/get_api_symbols_sectors_by_slug_error.py` |
+| `Error` | `alphai/models/error.py` |
 

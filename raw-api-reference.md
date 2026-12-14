@@ -2,326 +2,14 @@
 
 **Raw** endpoints, reached through `with_raw_response`, return `ApiResult[T, E]` and never raise for an API error. For the parsed endpoints, see [API Reference](api-reference.md).
 
-> Source: [AlphaaiClient](alphaai/client.py)
-
-## WellKnown
-
-> Source: [WellKnown](alphaai/apis/well_known.py)
-
-<details>
-<summary><code>def oauth_authorization_server_well_known_oauth_authorization_server_get(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.well_known.with_raw_response.oauth_authorization_server_well_known_oauth_authorization_server_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-**Async**
-
-```python
-result = await async_client.well_known.with_raw_response.oauth_authorization_server_well_known_oauth_authorization_server_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [RawError](alphaai/core/results.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[RawError](alphaai/core/results.py)</code>
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_authorization_server_well_known_oauth_authorization_server_mcp_get(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.well_known.with_raw_response.oauth_authorization_server_well_known_oauth_authorization_server_mcp_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-**Async**
-
-```python
-result = await async_client.well_known.with_raw_response.oauth_authorization_server_well_known_oauth_authorization_server_mcp_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [RawError](alphaai/core/results.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[RawError](alphaai/core/results.py)</code>
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_protected_resource_well_known_oauth_protected_resource_get(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.well_known.with_raw_response.oauth_protected_resource_well_known_oauth_protected_resource_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-**Async**
-
-```python
-result = await async_client.well_known.with_raw_response.oauth_protected_resource_well_known_oauth_protected_resource_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [RawError](alphaai/core/results.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[RawError](alphaai/core/results.py)</code>
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_protected_resource_well_known_oauth_protected_resource_mcp_get(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.well_known.with_raw_response.oauth_protected_resource_well_known_oauth_protected_resource_mcp_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-**Async**
-
-```python
-result = await async_client.well_known.with_raw_response.oauth_protected_resource_well_known_oauth_protected_resource_mcp_get()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [RawError](alphaai/core/results.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[RawError](alphaai/core/results.py)</code>
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
+> Source: [AlphaiClient](alphai/client.py)
 
 ## Calendar
 
-> Source: [Calendar](alphaai/apis/calendar.py)
+> Source: [Calendar](alphai/apis/calendar.py)
 
 <details>
-<summary><code>def get_api_calendar(*, from_date: str | None = None, to_date: str | None = None, event_key: str | None = None, importance: ImportanceGetApiCalendarOrStr | None = None, country: CountryGetApiCalendarOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[CalendarEvents, GetApiCalendarErrorBody]</code></summary>
+<summary><code>def get_api_calendar(*, from_date: str | None = None, to_date: str | None = None, event_key: str | None = None, importance: ImportanceOrStr | None = None, country: CountryOrStr | None = Country.US, request_options: RequestOptionsOrDict | None = None) -> ApiResult[CalendarEvents, GetApiCalendarErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -399,9 +87,9 @@ match result:
 | <code>from_date</code> | <code>str \| None</code> | Window start, inclusive. `YYYY-MM-DD` (UTC midnight) or an ISO datetime (naive = UTC). Default: today, UTC midnight.<br>**Default**: <code>None</code> |
 | <code>to_date</code> | <code>str \| None</code> | Window end, exclusive. Same formats. Default `from_date` + 7 days; span capped at 400 days.<br>**Default**: <code>None</code> |
 | <code>event_key</code> | <code>str \| None</code> | Narrow to specific series, comma-separated. Unknown keys return 400.<br>**Default**: <code>None</code> |
-| <code>importance</code> | <code>[ImportanceGetApiCalendarOrStr](alphaai/models/enums/importance_get_api_calendar.py) \| None</code> | Narrow by importance tier.<br>**Default**: <code>None</code> |
-| <code>country</code> | <code>[CountryGetApiCalendarOrStr](alphaai/models/enums/country_get_api_calendar.py) \| None</code> | v1 covers US releases only.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>importance</code> | <code>[ImportanceOrStr](alphai/models/enums/importance.py) \| None</code> | Narrow by importance tier.<br>**Default**: <code>None</code> |
+| <code>country</code> | <code>[CountryOrStr](alphai/models/enums/country.py) \| None</code> | v1 covers US releases only.<br>**Default**: <code>Country.US</code> |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -411,140 +99,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[CalendarEvents](alphaai/models/calendar_events.py), [GetApiCalendarErrorBody](alphaai/errors/get_api_calendar_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[CalendarEvents](alphai/models/calendar_events.py), [GetApiCalendarErrorBody](alphai/errors/get_api_calendar_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[CalendarEvents](alphaai/models/calendar_events.py)</code> -- Occurrences within the window, `scheduled_at` ascending.
+**On `Success`**: `payload` is <code>[CalendarEvents](alphai/models/calendar_events.py)</code> -- Occurrences within the window, `scheduled_at` ascending.
 
-**On `Failure`**: `error` is <code>[GetApiCalendarErrorBody](alphaai/errors/get_api_calendar_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def get_api_calendar_earnings(*, from_date: Date | None = None, to_date: Date | None = None, ticker: str | None = None, sector: str | None = None, detail: DetailGetApiCalendarEarningsOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[EarningsCalendar, GetApiCalendarEarningsErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Companies with an upcoming report date, by day. Only dates the source
-marks as confirmed are listed; estimates are left out, so later days
-fill in as companies announce, and a company missing here may still
-report. Covers large and actively followed companies, not every listing.
-
-Today and the 7 days before it also list the companies whose report we
-read, on the day the filing landed, with `status` `reported`. Set
-`from_date` to reach them; the default window starts today. A company
-can appear on a past day and on a later date when the source still
-holds that date.
-
-One row per company on a day, share classes included. Rows are ordered by
-day, then by how much recent news the company drew. There is no pagination:
-the window and the calendar's own size bound the response.
-
-`report_date` is a New York market day. `session` is the expected
-session when the source states one, never an exact time. `status` turns
-to `reported` once the company's SEC filing lands, which can be up to
-two days before `report_date`; `reported_at` is then that filing's
-acceptance time. A company outside SEC filings (a foreign local listing)
-stays `scheduled`.
-
-`detail=full` adds `previous_read`: the company's own guidance and what
-to watch, from our AI read of its previous report. It is not an analyst
-estimate. It also adds `report_read`, the uid, listing, period and verdict
-of our read of the report the row is about. Use
-`/api/symbols/{ticker}/earnings/` for the reads themselves and
-`/api/calendar/` for macro releases.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.calendar.with_raw_response.get_api_calendar_earnings(
-    from_date=date(2026, 11, 9), to_date=date(2026, 11, 16), ticker="NVDA,GOOGL", sector="Healthcare"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type EarningsCalendar
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type GetApiCalendarEarningsErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.calendar.with_raw_response.get_api_calendar_earnings(
-    from_date=date(2026, 11, 9), to_date=date(2026, 11, 16), ticker="NVDA,GOOGL", sector="Healthcare"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type EarningsCalendar
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type GetApiCalendarEarningsErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>from_date</code> | <code>Date \| None</code> | First market day, inclusive, `YYYY-MM-DD`. Default: today in New York. Days more than 7 days before today hold no rows.<br>**Default**: <code>None</code> |
-| <code>to_date</code> | <code>Date \| None</code> | Last market day, exclusive. Default `from_date` + 7 days; span capped at 45 days.<br>**Default**: <code>None</code> |
-| <code>ticker</code> | <code>str \| None</code> | Only these companies, comma-separated, up to 50. Another share class of a company matches and answers under the symbol you asked for.<br>**Default**: <code>None</code> |
-| <code>sector</code> | <code>str \| None</code> | Only this sector, case-insensitive, as `/api/symbols/` spells it.<br>**Default**: <code>None</code> |
-| <code>detail</code> | <code>[DetailGetApiCalendarEarningsOrStr](alphaai/models/enums/detail_get_api_calendar_earnings.py) \| None</code> | `full` adds `previous_read` and `report_read` to each row.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[EarningsCalendar](alphaai/models/earnings_calendar.py), [GetApiCalendarEarningsErrorBody](alphaai/errors/get_api_calendar_earnings_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>[EarningsCalendar](alphaai/models/earnings_calendar.py)</code> -- Companies reporting, or having reported, in the window.
-
-**On `Failure`**: `error` is <code>[GetApiCalendarEarningsErrorBody](alphaai/errors/get_api_calendar_earnings_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiCalendarErrorBody](alphai/errors/get_api_calendar_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -556,7 +123,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 
 ## CoverageApi
 
-> Source: [CoverageApi](alphaai/apis/coverage_api.py)
+> Source: [CoverageApi](alphai/apis/coverage_api.py)
 
 <details>
 <summary><code>def get_api_coverage(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Coverage, GetApiCoverageErrorBody]</code></summary>
@@ -640,7 +207,7 @@ match result:
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -650,18 +217,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[Coverage](alphaai/models/coverage.py), [GetApiCoverageErrorBody](alphaai/errors/get_api_coverage_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[Coverage](alphai/models/coverage.py), [GetApiCoverageErrorBody](alphai/errors/get_api_coverage_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[Coverage](alphaai/models/coverage.py)</code> -- The passport, one object per source in a fixed order.
+**On `Success`**: `payload` is <code>[Coverage](alphai/models/coverage.py)</code> -- The passport, one object per source in a fixed order.
 
-**On `Failure`**: `error` is <code>[GetApiCoverageErrorBody](alphaai/errors/get_api_coverage_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiCoverageErrorBody](alphai/errors/get_api_coverage_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 429, 503 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 429, 503 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -673,10 +240,10 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 
 ## News
 
-> Source: [News](alphaai/apis/news.py)
+> Source: [News](alphai/apis/news.py)
 
 <details>
-<summary><code>def get_api_news(*, cursor: str | None = None, symbol: str | None = None, category: list[NewsCategoryOrStr] | None = None, exclude_categories: list[NewsCategoryOrStr] | None = None, min_relevance: int | None = 4, page_size: int | None = 10, collapse: CollapseGetApiNewsOrStr | None = None, collapse_stories: bool | None = False, sort: Sort1GetApiNewsOrStr | None = None, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, source_type: list[NewsSourceTypeOrStr] | None = None, item: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsErrorBody]</code></summary>
+<summary><code>def get_api_news(*, cursor: str | None = None, symbol: str | None = None, category: list[NewsCategoryOrStr] | None = None, exclude_categories: list[NewsCategoryOrStr] | None = None, min_relevance: int | None = 4, page_size: int | None = 10, collapse: CollapseOrStr | None = None, collapse_stories: bool | None = False, sort: SortIngestedOrStr | None = SortIngested.PUBLISHED, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, source_type: list[NewsSourceTypeOrStr] | None = None, item: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -788,18 +355,18 @@ match result:
 | --- | --- | --- |
 | <code>cursor</code> | <code>str \| None</code> | Opaque cursor from a prior response's `next_cursor`. Omit for the newest page.<br>**Default**: <code>None</code> |
 | <code>symbol</code> | <code>str \| None</code> | Filter to articles that mention this ticker. US equities use the bare symbol (`NVDA`); cryptocurrencies use the `<SYM>-USD` form (`BTC-USD`), and a bare crypto name resolves to it (`DOGE` matches `DOGE-USD`); foreign listings use the Yahoo suffix (`VOD.L`). A delisted symbol returns its news history. A renamed company's current ticker also matches articles tagged with its former ticker, and any share class of an issuer matches articles tagged with its other listed classes (`GOOGL` includes rows tagged `GOOG`); article tags stay as published. `ticker` is accepted as an alias.<br>**Default**: <code>None</code> |
-| <code>category</code> | <code>list&#91;[NewsCategoryOrStr](alphaai/models/enums/news_category.py)&#93; \| None</code> | Keep only these categories. Accepts a single value, a CSV list (`category=earnings,insider`), or a repeated parameter — matches any of them (OR).<br>**Default**: <code>None</code> |
-| <code>exclude_categories</code> | <code>list&#91;[NewsCategoryOrStr](alphaai/models/enums/news_category.py)&#93; \| None</code> | Drop these categories from the feed. Same single / CSV / repeated forms as `category`.<br>**Default**: <code>None</code> |
+| <code>category</code> | <code>list&#91;[NewsCategoryOrStr](alphai/models/enums/news_category.py)&#93; \| None</code> | Keep only these categories. Accepts a single value, a CSV list (`category=earnings,insider`), or a repeated parameter — matches any of them (OR).<br>**Default**: <code>None</code> |
+| <code>exclude_categories</code> | <code>list&#91;[NewsCategoryOrStr](alphai/models/enums/news_category.py)&#93; \| None</code> | Drop these categories from the feed. Same single / CSV / repeated forms as `category`.<br>**Default**: <code>None</code> |
 | <code>min_relevance</code> | <code>int \| None</code> | Override the default ≥4 threshold.<br>**Default**: <code>4</code> |
 | <code>page_size</code> | <code>int \| None</code> | Items per page, default `10`. Any value from `1` to `20` is accepted on every tier; `21`-`50` requires a Pro key. A value outside `1`-`50`, or an over-`20` page without a Pro key, returns 400 — the page is never silently clamped. Pagination is otherwise unchanged: pass each response's `next_cursor` back as `cursor` regardless of page size. `limit` is accepted as an alias.<br>**Default**: <code>10</code> |
-| <code>collapse</code> | <code>[CollapseGetApiNewsOrStr](alphaai/models/enums/collapse_get_api_news.py) \| None</code> | `story` collapses coverage of one event to a single representative row (the story root): syndicated reprints and independently written articles about the same event, matched on headline and lead similarity. Populates the `story_id`, `sources_count` and `sources` fields on each item. Omit for the full feed (every article, story fields `null`). Only `story` is accepted; any other value returns 400.<br>Note: row-level filters (`symbol`, `category`, `min_relevance`) apply to the story's representative root, so a story whose root does not match the filter is omitted entirely. The root is the best copy the enricher has seen: a later copy that outscores a weak root (one below 7) takes the root over, so a story's `story_id` and its place in the feed can move once to that copy; a root at 7 or above is never replaced. An 8-K that carries a press release as its exhibit is a member of that release's story (same issuer, the release's headline inside the filing, within 3 hours) when the release itself scores at or above the feed floor, so with `source_type=sec_form8k` a collapsed feed omits such filings — read them uncollapsed. A filing whose release scored below the floor stays its own story.<br>**Default**: <code>None</code> |
+| <code>collapse</code> | <code>[CollapseOrStr](alphai/models/enums/collapse.py) \| None</code> | `story` collapses coverage of one event to a single representative row (the story root): syndicated reprints and independently written articles about the same event, matched on headline and lead similarity. Populates the `story_id`, `sources_count` and `sources` fields on each item. Omit for the full feed (every article, story fields `null`). Only `story` is accepted; any other value returns 400.<br>Note: row-level filters (`symbol`, `category`, `min_relevance`) apply to the story's representative root, so a story whose root does not match the filter is omitted entirely. The root is the best copy the enricher has seen: a later copy that outscores a weak root (one below 7) takes the root over, so a story's `story_id` and its place in the feed can move once to that copy; a root at 7 or above is never replaced. An 8-K that carries a press release as its exhibit is a member of that release's story (same issuer, the release's headline inside the filing, within 3 hours) when the release itself scores at or above the feed floor, so with `source_type=sec_form8k` a collapsed feed omits such filings — read them uncollapsed. A filing whose release scored below the floor stays its own story.<br>**Default**: <code>None</code> |
 | <code>collapse_stories</code> | <code>bool \| None</code> | Boolean alias matching the MCP and Python SDK option. `true` is equivalent to `collapse=story`; `false` leaves articles ungrouped. Send either `collapse` or `collapse_stories`, not both (400).<br>**Default**: <code>False</code> |
-| <code>sort</code> | <code>[Sort1GetApiNewsOrStr](alphaai/models/enums/sort1_get_api_news.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode: rows in the order they became available, ascending, with `next_cursor` always returned (empty `results` = caught up) — see the endpoint description. All other filters apply unchanged in both modes. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>None</code> |
+| <code>sort</code> | <code>[SortIngestedOrStr](alphai/models/enums/sort_ingested.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode: rows in the order they became available, ascending, with `next_cursor` always returned (empty `results` = caught up) — see the endpoint description. All other filters apply unchanged in both modes. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>SortIngested.PUBLISHED</code> |
 | <code>from_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive lower bound on `time_published` — when the article was published, not when it entered the feed. ISO-8601; a value without a timezone is read as UTC. A bare date (`2026-06-01`) means that day's midnight.<br>Reaching further back than your plan's archive horizon returns 403 (see the `403` response) — the window is subject to the same tiered depth as a deep `cursor`, and on the first page just the same. Cannot be combined with `sort=ingested` (400): delta mode returns rows in ingest order from your cursor and never walks back into history.<br>**Default**: <code>None</code> |
 | <code>to_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive upper bound on `time_published`, same format as `from_date`. A bare date (`2026-06-01`) covers the WHOLE day (through `23:59:59.999999Z`), so `from_date=2026-06-01&to_date=2026-06-01` returns that day rather than an empty page. `from_date` later than `to_date` returns 400.<br>**Default**: <code>None</code> |
-| <code>source_type</code> | <code>list&#91;[NewsSourceTypeOrStr](alphaai/models/enums/news_source_type.py)&#93; \| None</code> | Keep only rows ingested from these sources: `gdelt` (press coverage), `sec_form4` (insider transactions), `sec_form8k` (8-K current reports), `sec_form6k` (a foreign private issuer's 6-K earnings release). Same single / CSV / repeated forms as `category`, OR-matched. Unknown values return 400. Composes with every other filter: `source_type=sec_form8k&symbol=NVDA` is one company's 8-Ks, `source_type=gdelt&min_relevance=8` is the press without any filing.<br>**Default**: <code>None</code> |
+| <code>source_type</code> | <code>list&#91;[NewsSourceTypeOrStr](alphai/models/enums/news_source_type.py)&#93; \| None</code> | Keep only rows ingested from these sources: `gdelt` (press coverage), `sec_form4` (insider transactions), `sec_form8k` (8-K current reports), `sec_form6k` (a foreign private issuer's 6-K earnings release). Same single / CSV / repeated forms as `category`, OR-matched. Unknown values return 400. Composes with every other filter: `source_type=sec_form8k&symbol=NVDA` is one company's 8-Ks, `source_type=gdelt&min_relevance=8` is the press without any filing.<br>**Default**: <code>None</code> |
 | <code>item</code> | <code>str \| None</code> | 8-K item code, e.g. `5.02` (officer departures/appointments), `8.01` (other events), `1.01` (material agreements). Keeps only 8-K filings that carry the item — ANY item of the filing, not just the one that drove its category — and implies `source_type=sec_form8k`; `item` next to any other `source_type` returns 400 (only 8-Ks have item codes). The category filter already covers the two headline items (`2.02` → `earnings`, `2.01` → `mergers_acquisitions`); `item` is for everything else. A filing SEC served no document for has an empty item list and never matches. Every matched row carries the `filing` block.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -809,19 +376,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[NewsPagination](alphaai/models/news_pagination.py), [GetApiNewsErrorBody](alphaai/errors/get_api_news_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[NewsPagination](alphai/models/news_pagination.py), [GetApiNewsErrorBody](alphai/errors/get_api_news_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[NewsPagination](alphaai/models/news_pagination.py)</code> -- A page of enriched articles.
+**On `Success`**: `payload` is <code>[NewsPagination](alphai/models/news_pagination.py)</code> -- A page of enriched articles.
 
-**On `Failure`**: `error` is <code>[GetApiNewsErrorBody](alphaai/errors/get_api_news_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsErrorBody](alphai/errors/get_api_news_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 409, 429, 503 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 409, 429, 503 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -915,7 +482,7 @@ match result:
 | <code>tickers</code> | <code>list&#91;str&#93;</code> | 1–100 distinct symbols, comma-separated or repeated; case-insensitive. |
 | <code>hours</code> | <code>int \| None</code> | Value sent with the request.<br>**Default**: <code>24</code> |
 | <code>limit</code> | <code>int \| None</code> | Maximum grouped stories in each section; this brief has no cursor.<br>**Default**: <code>20</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -925,19 +492,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[WatchlistBriefDto](alphaai/models/watchlist_brief_dto.py), [GetApiNewsBriefErrorBody](alphaai/errors/get_api_news_brief_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[WatchlistBriefDto](alphai/models/watchlist_brief_dto.py), [GetApiNewsBriefErrorBody](alphai/errors/get_api_news_brief_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[WatchlistBriefDto](alphaai/models/watchlist_brief_dto.py)</code> -- Brief with explicit coverage and truncation information.
+**On `Success`**: `payload` is <code>[WatchlistBriefDto](alphai/models/watchlist_brief_dto.py)</code> -- Brief with explicit coverage and truncation information.
 
-**On `Failure`**: `error` is <code>[GetApiNewsBriefErrorBody](alphaai/errors/get_api_news_brief_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsBriefErrorBody](alphai/errors/get_api_news_brief_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1006,7 +573,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>uid</code> | <code>str</code> | Value sent with the request. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1016,18 +583,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[RichNewsArticle](alphaai/models/rich_news_article.py), [GetApiNewsByUidErrorBody](alphaai/errors/get_api_news_by_uid_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[RichNewsArticle](alphai/models/rich_news_article.py), [GetApiNewsByUidErrorBody](alphai/errors/get_api_news_by_uid_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[RichNewsArticle](alphaai/models/rich_news_article.py)</code> -- A single enriched article.
+**On `Success`**: `payload` is <code>[RichNewsArticle](alphai/models/rich_news_article.py)</code> -- A single enriched article.
 
-**On `Failure`**: `error` is <code>[GetApiNewsByUidErrorBody](alphaai/errors/get_api_news_by_uid_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsByUidErrorBody](alphai/errors/get_api_news_by_uid_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1095,7 +662,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>uid</code> | <code>str</code> | Value sent with the request. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1105,18 +672,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[ApiNewsRelatedResponse](alphaai/models/api_news_related_response.py), [GetApiNewsByUidRelatedErrorBody](alphaai/errors/get_api_news_by_uid_related_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[ApiNewsRelatedResponse](alphai/models/api_news_related_response.py), [GetApiNewsByUidRelatedErrorBody](alphai/errors/get_api_news_by_uid_related_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ApiNewsRelatedResponse](alphaai/models/api_news_related_response.py)</code> -- Related enriched articles (possibly fewer than 6).
+**On `Success`**: `payload` is <code>[ApiNewsRelatedResponse](alphai/models/api_news_related_response.py)</code> -- Related enriched articles (possibly fewer than 6).
 
-**On `Failure`**: `error` is <code>[GetApiNewsByUidRelatedErrorBody](alphaai/errors/get_api_news_by_uid_related_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsByUidRelatedErrorBody](alphai/errors/get_api_news_by_uid_related_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1127,7 +694,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_news_insider(*, cursor: str | None = None, symbol: str | None = None, min_relevance: int | None = 4, is_10b5_1: bool | None = None, page_size: int | None = 10, sort: Sort1GetApiNewsInsiderOrStr | None = None, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, format_: FormatGetApiNewsInsiderOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsInsiderErrorBody]</code></summary>
+<summary><code>def get_api_news_insider(*, cursor: str | None = None, symbol: str | None = None, min_relevance: int | None = 4, is_10b5_1: bool | None = None, page_size: int | None = 10, sort: SortIngestedOrStr | None = SortIngested.PUBLISHED, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, format_: FormatOrStr | None = Format.JSON, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsInsiderErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -1219,11 +786,11 @@ match result:
 | <code>min_relevance</code> | <code>int \| None</code> | Override the default ≥4 threshold. Insider rows score deterministically from the event's summed dollar value (plus buy/10b5-1 modifiers), and a sale tops out at 6, so this acts as an "only large trades" dial: `min_relevance=6` keeps purchases from roughly $500k and sales from roughly $1M, `min_relevance=7` keeps purchases from roughly $1M and no sales, except a large buyback by the company from a holder who keeps a stake (`transaction_code` `D`). A 10b5-1 plan trade sits one step lower.<br>**Default**: <code>4</code> |
 | <code>is_10b5_1</code> | <code>bool \| None</code> | Filter on the same field each item's `insider` block reports: the event's Rule 10b5-1 status. Omit for every event; `false` returns discretionary trades only — the "hide pre-scheduled sales" dial, since a 10b5-1 ladder was set up months earlier and carries no timing decision; `true` returns plan events only. Event-level, like the field itself: a filing whose group mixes plan and discretionary tranches counts as a plan event on both. The two values partition the feed, so `true` and `false` pages always add up to the unfiltered one.<br>**Default**: <code>None</code> |
 | <code>page_size</code> | <code>int \| None</code> | Items per page, default `10`. Any value from `1` to `20` is accepted on every tier; `21`-`50` requires a Pro key. A value outside `1`-`50`, or an over-`20` page without a Pro key, returns 400. `limit` is accepted as an alias.<br>**Default**: <code>10</code> |
-| <code>sort</code> | <code>[Sort1GetApiNewsInsiderOrStr](alphaai/models/enums/sort1_get_api_news_insider.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode, with the same contract as on `/api/news/`: rows in the order they became available, ascending, `next_cursor` always returned (empty `results` = caught up), and all other filters applied unchanged. Prefer it for watching insider activity — a Form 4 is filed days after the trade it reports, so a new event routinely lands below the newest page of the publish-ordered feed and a poller reading only the head misses it. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>None</code> |
+| <code>sort</code> | <code>[SortIngestedOrStr](alphai/models/enums/sort_ingested.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode, with the same contract as on `/api/news/`: rows in the order they became available, ascending, `next_cursor` always returned (empty `results` = caught up), and all other filters applied unchanged. Prefer it for watching insider activity — a Form 4 is filed days after the trade it reports, so a new event routinely lands below the newest page of the publish-ordered feed and a poller reading only the head misses it. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>SortIngested.PUBLISHED</code> |
 | <code>from_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive lower bound on `time_published`, identical in format and behaviour to the parameter on `/api/news/` (ISO-8601, naive read as UTC, tier-gated with 403, refused with `sort=ingested`).<br>Note which clock it is: `time_published` is when the filing reached the feed, NOT the insider's `transaction_date` reported in the `insider` block. A Form 4 is filed days after the trade, so a window over trade dates is a different question and this parameter does not answer it.<br>**Default**: <code>None</code> |
 | <code>to_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive upper bound on `time_published`. A bare date covers the whole day; same clock caveat as `from_date`.<br>**Default**: <code>None</code> |
-| <code>format_</code> | <code>[FormatGetApiNewsInsiderOrStr](alphaai/models/enums/format_get_api_news_insider.py) \| None</code> | Response format. `json` (default) is the page described below.<br>`csv` streams the same feed as a file: one row per insider event,<br>the same filters (`symbol`, `min_relevance`, `is_10b5_1`,<br>`from_date`/`to_date`, `sort`, `cursor`), walked page by page on<br>the server up to your plan's **row cap** — Free 500, Basic 2 000,<br>Pro 10 000 rows per file — inside your plan's archive horizon<br>(30 / 90 / 180 days). `page_size` has no effect on CSV. One<br>request counts once against your rate limit, whatever the file's<br>length.<br><br>Where a JSON page past the horizon returns 403, the file stops at the horizon and the<br>response headers say so (`X-Alphai-Truncated: archive_horizon`).<br>Validation errors (a bad cursor, an inverted window, a window with<br>`sort=ingested`) are the same 400 JSON bodies as for `format=json`,<br>sent before any row.<br><br>Concurrent feed changes or a connection error can interrupt the<br>stream after headers are sent. Accept a file only after the stream<br>completes and the number of parsed CSV data rows matches<br>`X-Alphai-Rows`. Otherwise discard the partial file and retry the<br>original request; do not advance to `X-Alphai-Next-Cursor`.<br><br>Response: `Content-Type: text/csv; charset=utf-8`,<br>`Content-Disposition: attachment; filename="alphai-insider-<date>.csv"`,<br>`Cache-Control: private, no-store`, plus the `X-Alphai-*` headers<br>listed under the 200 response: `X-Alphai-Rows` (data rows in the<br>file), `X-Alphai-Row-Cap` (your plan's cap), `X-Alphai-Truncated`<br>(`row_cap` — more rows exist, continue with the cursor;<br>`archive_horizon` — the walk reached your plan's archive depth;<br>`false` — the file holds everything the filters select) and<br>`X-Alphai-Next-Cursor` (present when there is more: the same token<br>a JSON page would have returned at that position, so you can<br>continue in either format).<br><br>Columns, in order: `uid`, `time_published`, `tickers`<br>(`\|`-joined), `title`, `url`, `category`, `relevance_score`,<br>`side`, `transaction_code`, `shares`, `avg_price_usd`,<br>`total_value_usd`, `is_10b5_1`, `insider_name`, `insider_title`,<br>`is_officer`, `is_director`, `is_ten_percent_owner`,<br>`transaction_date`, `filed_at`, `late_filing`, `summary` — the<br>JSON item's fields and its `insider` block flattened (event<br>columns are empty for a row without a block). RFC 4180 quoting,<br>LF line endings, UTF-8, timestamps in ISO 8601 UTC (`Z`),<br>booleans `true`/`false`, an empty cell for null, never the article<br>body. A free-text cell that begins with `=`, `+`, `-`, `@` or a<br>tab is prefixed with an apostrophe so it cannot run as a formula<br>when the file is opened in a spreadsheet.<br><br>Select the format with this parameter only: an `Accept: text/csv`<br>header on its own still returns JSON, and a client that sends<br>`Accept: application/json` together with `format=csv` gets 406.<br>With `sort=ingested` and no cursor the file holds the newest rows<br>(up to the cap) in ingest order and the cursor parks at the head,<br>like the JSON prime page; with a cursor it holds everything since<br>that position, with rows older than your archive horizon skipped<br>and reported as `archive_horizon`.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>format_</code> | <code>[FormatOrStr](alphai/models/enums/format.py) \| None</code> | Response format. `json` (default) is the page described below.<br>`csv` streams the same feed as a file: one row per insider event,<br>the same filters (`symbol`, `min_relevance`, `is_10b5_1`,<br>`from_date`/`to_date`, `sort`, `cursor`), walked page by page on<br>the server up to your plan's **row cap** — Free 500, Basic 2 000,<br>Pro 10 000 rows per file — inside your plan's archive horizon<br>(30 / 90 / 180 days). `page_size` has no effect on CSV. One<br>request counts once against your rate limit, whatever the file's<br>length.<br><br>Where a JSON page past the horizon returns 403, the file stops at the horizon and the<br>response headers say so (`X-Alphai-Truncated: archive_horizon`).<br>Validation errors (a bad cursor, an inverted window, a window with<br>`sort=ingested`) are the same 400 JSON bodies as for `format=json`,<br>sent before any row.<br><br>Concurrent feed changes or a connection error can interrupt the<br>stream after headers are sent. Accept a file only after the stream<br>completes and the number of parsed CSV data rows matches<br>`X-Alphai-Rows`. Otherwise discard the partial file and retry the<br>original request; do not advance to `X-Alphai-Next-Cursor`.<br><br>Response: `Content-Type: text/csv; charset=utf-8`,<br>`Content-Disposition: attachment; filename="alphai-insider-<date>.csv"`,<br>`Cache-Control: private, no-store`, plus the `X-Alphai-*` headers<br>listed under the 200 response: `X-Alphai-Rows` (data rows in the<br>file), `X-Alphai-Row-Cap` (your plan's cap), `X-Alphai-Truncated`<br>(`row_cap` — more rows exist, continue with the cursor;<br>`archive_horizon` — the walk reached your plan's archive depth;<br>`false` — the file holds everything the filters select) and<br>`X-Alphai-Next-Cursor` (present when there is more: the same token<br>a JSON page would have returned at that position, so you can<br>continue in either format).<br><br>Columns, in order: `uid`, `time_published`, `tickers`<br>(`\|`-joined), `title`, `url`, `category`, `relevance_score`,<br>`side`, `transaction_code`, `shares`, `avg_price_usd`,<br>`total_value_usd`, `is_10b5_1`, `insider_name`, `insider_title`,<br>`is_officer`, `is_director`, `is_ten_percent_owner`,<br>`transaction_date`, `filed_at`, `late_filing`, `summary` — the<br>JSON item's fields and its `insider` block flattened (event<br>columns are empty for a row without a block). RFC 4180 quoting,<br>LF line endings, UTF-8, timestamps in ISO 8601 UTC (`Z`),<br>booleans `true`/`false`, an empty cell for null, never the article<br>body. A free-text cell that begins with `=`, `+`, `-`, `@` or a<br>tab is prefixed with an apostrophe so it cannot run as a formula<br>when the file is opened in a spreadsheet.<br><br>Select the format with this parameter only: an `Accept: text/csv`<br>header on its own still returns JSON, and a client that sends<br>`Accept: application/json` together with `format=csv` gets 406.<br>With `sort=ingested` and no cursor the file holds the newest rows<br>(up to the cap) in ingest order and the cursor parks at the head,<br>like the JSON prime page; with a cursor it holds everything since<br>that position, with rows older than your archive horizon skipped<br>and reported as `archive_horizon`.<br>**Default**: <code>Format.JSON</code> |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1233,19 +800,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[NewsPagination](alphaai/models/news_pagination.py), [GetApiNewsInsiderErrorBody](alphaai/errors/get_api_news_insider_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[NewsPagination](alphai/models/news_pagination.py), [GetApiNewsInsiderErrorBody](alphai/errors/get_api_news_insider_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[NewsPagination](alphaai/models/news_pagination.py)</code> -- A page of enriched insider-transaction articles. Each item additionally carries the structured `insider` event block (side / shares / average price / total value / reporting owner) — populated on this endpoint only. With `format=csv`, the same rows as a streamed CSV file: see the `format` parameter for the columns, the per-plan row caps and the `X-Alphai-*` headers.
+**On `Success`**: `payload` is <code>[NewsPagination](alphai/models/news_pagination.py)</code> -- A page of enriched insider-transaction articles. Each item additionally carries the structured `insider` event block (side / shares / average price / total value / reporting owner) — populated on this endpoint only. With `format=csv`, the same rows as a streamed CSV file: see the `format` parameter for the columns, the per-plan row caps and the `X-Alphai-*` headers.
 
-**On `Failure`**: `error` is <code>[GetApiNewsInsiderErrorBody](alphaai/errors/get_api_news_insider_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsInsiderErrorBody](alphai/errors/get_api_news_insider_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 409, 429, 503 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 409, 429, 503 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1256,7 +823,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_news_insider_clusters(*, days: int | None = 30, min_buyers: int | None = 2, min_usd: int | None = None, pattern: Pattern1GetApiNewsInsiderClustersOrStr | None = None, symbol: str | None = None, sort: Sort3GetApiNewsInsiderClustersOrStr | None = None, cursor: str | None = None, page_size: int | None = 10, request_options: RequestOptionsOrDict | None = None) -> ApiResult[InsiderClustersPage, GetApiNewsInsiderClustersErrorBody]</code></summary>
+<summary><code>def get_api_news_insider_clusters(*, days: int | None = 30, min_buyers: int | None = 2, min_usd: int | None = None, pattern: PatternGetApiNewsInsiderClustersOrStr | None = PatternGetApiNewsInsiderClusters.OPEN_MARKET, symbol: str | None = None, sort: SortGetApiNewsInsiderClustersOrStr | None = SortGetApiNewsInsiderClusters.RECENT, cursor: str | None = None, page_size: int | None = 10, request_options: RequestOptionsOrDict | None = None) -> ApiResult[InsiderClustersPage, GetApiNewsInsiderClustersErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -1342,12 +909,12 @@ match result:
 | <code>days</code> | <code>int \| None</code> | Lookback in days over `known_at`, `1`-`90`, default `30`. Deeper than your plan's archive horizon (Free 30, Basic 90) returns 403.<br>**Default**: <code>30</code> |
 | <code>min_buyers</code> | <code>int \| None</code> | Minimum headcount, `2`-`10`, default `2`: independent buyers for `open_market` / `holders_only` episodes, everyone who bought (`buyers_total`) for `plan_or_offering` ones, where by construction fewer than two buyers are independent.<br>**Default**: <code>2</code> |
 | <code>min_usd</code> | <code>int \| None</code> | Drop episodes whose `total_usd` is below this. An episode with an unknown total (`value_partial` with no priced fill) is kept, not dropped — a missing number is not a small one.<br>**Default**: <code>None</code> |
-| <code>pattern</code> | <code>[Pattern1GetApiNewsInsiderClustersOrStr](alphaai/models/enums/pattern1_get_api_news_insider_clusters.py) \| None</code> | `open_market` (default), `plan_or_offering`, `holders_only`, or `all`. Insiders taking a $70M IPO allocation is an event too; it is labeled, not hidden, when you ask for it.<br>**Default**: <code>None</code> |
+| <code>pattern</code> | <code>[PatternGetApiNewsInsiderClustersOrStr](alphai/models/enums/pattern_get_api_news_insider_clusters.py) \| None</code> | `open_market` (default), `plan_or_offering`, `holders_only`, or `all`. Insiders taking a $70M IPO allocation is an event too; it is labeled, not hidden, when you ask for it.<br>**Default**: <code>PatternGetApiNewsInsiderClusters.OPEN_MARKET</code> |
 | <code>symbol</code> | <code>str \| None</code> | One ticker. A renamed company's current ticker also matches episodes tagged with its former ticker, and share-class siblings (GOOGL / GOOG) match each other. A delisted ticker still returns its episodes when named explicitly; the unfiltered list shows active listings only. `ticker` is accepted as an alias.<br>**Default**: <code>None</code> |
-| <code>sort</code> | <code>[Sort3GetApiNewsInsiderClustersOrStr](alphaai/models/enums/sort3_get_api_news_insider_clusters.py) \| None</code> | `recent` (default) — newest `known_at` first; `buyers` — most independent buyers first, ties by value; `value` — largest `total_usd` first, unknown totals last. Cursors are sort-specific.<br>**Default**: <code>None</code> |
+| <code>sort</code> | <code>[SortGetApiNewsInsiderClustersOrStr](alphai/models/enums/sort_get_api_news_insider_clusters.py) \| None</code> | `recent` (default) — newest `known_at` first; `buyers` — most independent buyers first, ties by value; `value` — largest `total_usd` first, unknown totals last. Cursors are sort-specific.<br>**Default**: <code>SortGetApiNewsInsiderClusters.RECENT</code> |
 | <code>cursor</code> | <code>str \| None</code> | Opaque cursor from a prior response's `next_cursor`, with the same `sort`. Omit for the first page.<br>**Default**: <code>None</code> |
 | <code>page_size</code> | <code>int \| None</code> | Items per page, default `10`; `1`-`20` on every tier, `21`-`50` with a Pro key. `limit` is accepted as an alias.<br>**Default**: <code>10</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1357,19 +924,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[InsiderClustersPage](alphaai/models/insider_clusters_page.py), [GetApiNewsInsiderClustersErrorBody](alphaai/errors/get_api_news_insider_clusters_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[InsiderClustersPage](alphai/models/insider_clusters_page.py), [GetApiNewsInsiderClustersErrorBody](alphai/errors/get_api_news_insider_clusters_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[InsiderClustersPage](alphaai/models/insider_clusters_page.py)</code> -- A page of classified purchase episodes, newest known first by default.
+**On `Success`**: `payload` is <code>[InsiderClustersPage](alphai/models/insider_clusters_page.py)</code> -- A page of classified purchase episodes, newest known first by default.
 
-**On `Failure`**: `error` is <code>[GetApiNewsInsiderClustersErrorBody](alphaai/errors/get_api_news_insider_clusters_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsInsiderClustersErrorBody](alphai/errors/get_api_news_insider_clusters_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1380,7 +947,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_news_macro(*, cursor: str | None = None, category: str | None = None, min_relevance: int | None = 4, page_size: int | None = 10, sort: Sort1GetApiNewsMacroOrStr | None = None, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsMacroErrorBody]</code></summary>
+<summary><code>def get_api_news_macro(*, cursor: str | None = None, category: str | None = None, min_relevance: int | None = 4, page_size: int | None = 10, sort: SortIngestedOrStr | None = SortIngested.PUBLISHED, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsPagination, GetApiNewsMacroErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -1459,10 +1026,10 @@ match result:
 | <code>category</code> | <code>str \| None</code> | Narrow to a subset of the macro categories, comma-separated. Values outside `macro_economy`/`commodities`/`geopolitics` return 400 (the full category filter lives on `/api/news/`).<br>**Default**: <code>None</code> |
 | <code>min_relevance</code> | <code>int \| None</code> | Override the default ≥4 threshold. On release days the release itself scores 7-9, so `min_relevance=7` keeps roughly "the events" and drops the commentary.<br>**Default**: <code>4</code> |
 | <code>page_size</code> | <code>int \| None</code> | Items per page, default `10`. Any value from `1` to `20` is accepted on every tier; `21`-`50` requires a Pro key. A value outside `1`-`50`, or an over-`20` page without a Pro key, returns 400. `limit` is accepted as an alias.<br>**Default**: <code>10</code> |
-| <code>sort</code> | <code>[Sort1GetApiNewsMacroOrStr](alphaai/models/enums/sort1_get_api_news_macro.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode, with the same contract as on `/api/news/`. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>None</code> |
+| <code>sort</code> | <code>[SortIngestedOrStr](alphai/models/enums/sort_ingested.py) \| None</code> | `published` (default) is the reverse-chronological feed. `ingested` is delta-polling mode, with the same contract as on `/api/news/`. Cursors are mode-specific: a cursor is only valid with the sort mode that issued it (a mismatch returns 400).<br>**Default**: <code>SortIngested.PUBLISHED</code> |
 | <code>from_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive lower bound on `time_published`, exactly as on `/api/news/`: ISO-8601, a value without a timezone is read as UTC, a bare date (`2026-09-16`) means that day's midnight. "What did the tape say after the decision" is `from_date=<decision day>` plus `min_relevance=7`. Subject to your plan's archive horizon (403 on the first page, see the `403` response) and refused with `sort=ingested` (400).<br>**Default**: <code>None</code> |
 | <code>to_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive upper bound on `time_published`, same format as `from_date`. A bare date covers the WHOLE day, so `from_date=2026-09-16&to_date=2026-09-16` returns that day. `from_date` later than `to_date` returns 400.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1472,19 +1039,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[NewsPagination](alphaai/models/news_pagination.py), [GetApiNewsMacroErrorBody](alphaai/errors/get_api_news_macro_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[NewsPagination](alphai/models/news_pagination.py), [GetApiNewsMacroErrorBody](alphai/errors/get_api_news_macro_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[NewsPagination](alphaai/models/news_pagination.py)</code> -- A page of enriched macro articles.
+**On `Success`**: `payload` is <code>[NewsPagination](alphai/models/news_pagination.py)</code> -- A page of enriched macro articles.
 
-**On `Failure`**: `error` is <code>[GetApiNewsMacroErrorBody](alphaai/errors/get_api_news_macro_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsMacroErrorBody](alphai/errors/get_api_news_macro_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 409, 429, 503 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 409, 429, 503 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1495,7 +1062,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_news_search(q: str, *, cursor: str | None = None, symbol: str | None = None, category: list[NewsCategoryOrStr] | None = None, source_type: list[SourceTypeOrStr] | None = None, item: str | None = None, min_relevance: int | None = 4, page_size: int | None = 10, collapse: CollapseGetApiNewsSearchOrStr | None = None, collapse_stories: bool | None = False, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsSearchPage, GetApiNewsSearchErrorBody]</code></summary>
+<summary><code>def get_api_news_search(q: str, *, cursor: str | None = None, symbol: str | None = None, category: list[NewsCategoryOrStr] | None = None, source_type: list[SourceTypeOrStr] | None = None, item: str | None = None, min_relevance: int | None = 4, page_size: int | None = 10, collapse: CollapseOrStr | None = None, collapse_stories: bool | None = False, from_date: RFC3339DateTime | None = None, to_date: RFC3339DateTime | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[NewsSearchPage, GetApiNewsSearchErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -1588,16 +1155,16 @@ match result:
 | <code>q</code> | <code>str</code> | The words to search for, 2 to 200 characters (syntax above). `query` is accepted as an alias. |
 | <code>cursor</code> | <code>str \| None</code> | Opaque cursor from a prior response's `next_cursor`; only valid with the `q` that issued it.<br>**Default**: <code>None</code> |
 | <code>symbol</code> | <code>str \| None</code> | Hard ticker filter, same forms and expansions as on `/api/news/` (`ticker` is an alias).<br>**Default**: <code>None</code> |
-| <code>category</code> | <code>list&#91;[NewsCategoryOrStr](alphaai/models/enums/news_category.py)&#93; \| None</code> | Hard category filter — single value, CSV or repeated, OR-matched.<br>**Default**: <code>None</code> |
-| <code>source_type</code> | <code>list&#91;[SourceTypeOrStr](alphaai/models/enums/source_type.py)&#93; \| None</code> | Keep only rows ingested from these sources, same values and forms as on `/api/news/`: `gdelt` (press coverage), `sec_form4`, `sec_form8k`, `sec_form6k`. Single, CSV or repeated, OR-matched. Unknown values return 400.<br>**Default**: <code>None</code> |
+| <code>category</code> | <code>list&#91;[NewsCategoryOrStr](alphai/models/enums/news_category.py)&#93; \| None</code> | Hard category filter — single value, CSV or repeated, OR-matched.<br>**Default**: <code>None</code> |
+| <code>source_type</code> | <code>list&#91;[SourceTypeOrStr](alphai/models/enums/source_type.py)&#93; \| None</code> | Keep only rows ingested from these sources, same values and forms as on `/api/news/`: `gdelt` (press coverage), `sec_form4`, `sec_form8k`, `sec_form6k`. Single, CSV or repeated, OR-matched. Unknown values return 400.<br>**Default**: <code>None</code> |
 | <code>item</code> | <code>str \| None</code> | 8-K item code, e.g. `5.02`: only 8-K filings carrying that item (any item of the filing). Implies `source_type=sec_form8k`; next to any other `source_type` it returns 400.<br>**Default**: <code>None</code> |
 | <code>min_relevance</code> | <code>int \| None</code> | Override the default ≥4 threshold.<br>**Default**: <code>4</code> |
 | <code>page_size</code> | <code>int \| None</code> | Items per page, default `10`; `1`-`20` on every tier, up to `50` on a Pro key (`limit` is an alias).<br>**Default**: <code>10</code> |
-| <code>collapse</code> | <code>[CollapseGetApiNewsSearchOrStr](alphaai/models/enums/collapse_get_api_news_search.py) \| None</code> | `story` collapses coverage of one event to its best-ranked article, with `story_id`, `sources_count` and `sources` on each item.<br>**Default**: <code>None</code> |
+| <code>collapse</code> | <code>[CollapseOrStr](alphai/models/enums/collapse.py) \| None</code> | `story` collapses coverage of one event to its best-ranked article, with `story_id`, `sources_count` and `sources` on each item.<br>**Default**: <code>None</code> |
 | <code>collapse_stories</code> | <code>bool \| None</code> | Boolean alias: `true` is equivalent to `collapse=story`; `false` leaves articles ungrouped. Send either spelling, not both (400).<br>**Default**: <code>False</code> |
 | <code>from_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive lower bound on `time_published` (ISO-8601, UTC when naive; a bare date is that day's midnight). Past your archive horizon → 403.<br>**Default**: <code>None</code> |
 | <code>to_date</code> | <code>RFC3339DateTime \| None</code> | Inclusive upper bound on `time_published`; a bare date covers its whole day.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1607,20 +1174,20 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[NewsSearchPage](alphaai/models/news_search_page.py), [GetApiNewsSearchErrorBody](alphaai/errors/get_api_news_search_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[NewsSearchPage](alphai/models/news_search_page.py), [GetApiNewsSearchErrorBody](alphai/errors/get_api_news_search_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[NewsSearchPage](alphaai/models/news_search_page.py)</code> -- A page of ranked matches.
+**On `Success`**: `payload` is <code>[NewsSearchPage](alphai/models/news_search_page.py)</code> -- A page of ranked matches.
 
-**On `Failure`**: `error` is <code>[GetApiNewsSearchErrorBody](alphaai/errors/get_api_news_search_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsSearchErrorBody](alphai/errors/get_api_news_search_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| 503 | <code>[ApiNewsSearch503Error1](alphaai/models/api_news_search503_error1.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 429 | <code>[Error](alphai/models/error.py)</code> |
+| 503 | <code>[ApiNewsSearch503ErrorGetApiNewsSearch](alphai/models/api_news_search503_error_get_api_news_search.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -1683,7 +1250,7 @@ match result:
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -1693,750 +1260,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;list&#91;[RichNewsArticle](alphaai/models/rich_news_article.py)&#93;, [GetApiNewsTrendingErrorBody](alphaai/errors/get_api_news_trending_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;list&#91;[RichNewsArticle](alphai/models/rich_news_article.py)&#93;, [GetApiNewsTrendingErrorBody](alphai/errors/get_api_news_trending_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>list&#91;[RichNewsArticle](alphaai/models/rich_news_article.py)&#93;</code> -- List of enriched articles.
+**On `Success`**: `payload` is <code>list&#91;[RichNewsArticle](alphai/models/rich_news_article.py)&#93;</code> -- List of enriched articles.
 
-**On `Failure`**: `error` is <code>[GetApiNewsTrendingErrorBody](alphaai/errors/get_api_news_trending_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiNewsTrendingErrorBody](alphai/errors/get_api_news_trending_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-## OAuth
-
-> Source: [OAuth](alphaai/apis/o_auth.py)
-
-<details>
-<summary><code>def internal_list_user_grants_oauth_internal_users_user_id_grants_get(user_id: int, *, x_internal_ts: str | None = None, x_internal_sig: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, InternalListUserGrantsOauthInternalUsersUserIdGrantsGetErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.internal_list_user_grants_oauth_internal_users_user_id_grants_get(1)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type InternalListUserGrantsOauthInternalUsersUserIdGrantsGetErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.internal_list_user_grants_oauth_internal_users_user_id_grants_get(
-    1
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type InternalListUserGrantsOauthInternalUsersUserIdGrantsGetErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>user_id</code> | <code>int</code> | Value sent with the request. |
-| <code>x_internal_ts</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>x_internal_sig</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [InternalListUserGrantsOauthInternalUsersUserIdGrantsGetErrorBody](alphaai/errors/internal_list_user_grants_oauth_internal_users_user_id_grants_get_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[InternalListUserGrantsOauthInternalUsersUserIdGrantsGetErrorBody](alphaai/errors/internal_list_user_grants_oauth_internal_users_user_id_grants_get_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def internal_revoke_user_grant_oauth_internal_users_user_id_grants_client_id_delete(user_id: int, client_id: str, *, x_internal_ts: str | None = None, x_internal_sig: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, InternalRevokeUserGrantOauthInternalUsersUserIdGrantsClientIdDeleteErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `DELETE` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.internal_revoke_user_grant_oauth_internal_users_user_id_grants_client_id_delete(
-    1, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type InternalRevokeUserGrantOauthInternalUsersUserIdGrantsClientIdDeleteErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.internal_revoke_user_grant_oauth_internal_users_user_id_grants_client_id_delete(
-    1, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type InternalRevokeUserGrantOauthInternalUsersUserIdGrantsClientIdDeleteErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>user_id</code> | <code>int</code> | Value sent with the request. |
-| <code>client_id</code> | <code>str</code> | Value sent with the request. |
-| <code>x_internal_ts</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>x_internal_sig</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [InternalRevokeUserGrantOauthInternalUsersUserIdGrantsClientIdDeleteErrorBody](alphaai/errors/internal_revoke_user_grant_oauth_internal_users_user_id_grants_client_id_delete_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[InternalRevokeUserGrantOauthInternalUsersUserIdGrantsClientIdDeleteErrorBody](alphaai/errors/internal_revoke_user_grant_oauth_internal_users_user_id_grants_client_id_delete_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_authorize_consent_oauth_authorize_consent_post(content_type: ContentTypeOrStr, intent: str, csrf: str, decision: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OauthAuthorizeConsentOauthAuthorizeConsentPostErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `POST` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_authorize_consent_oauth_authorize_consent_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string", "some example string", "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthAuthorizeConsentOauthAuthorizeConsentPostErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_authorize_consent_oauth_authorize_consent_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string", "some example string", "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthAuthorizeConsentOauthAuthorizeConsentPostErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>content_type</code> | <code>[ContentTypeOrStr](alphaai/models/enums/content_type.py)</code> | Value sent with the request. |
-| <code>intent</code> | <code>str</code> | Value sent with the request. |
-| <code>csrf</code> | <code>str</code> | Value sent with the request. |
-| <code>decision</code> | <code>str</code> | Value sent with the request. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [OauthAuthorizeConsentOauthAuthorizeConsentPostErrorBody](alphaai/errors/oauth_authorize_consent_oauth_authorize_consent_post_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[OauthAuthorizeConsentOauthAuthorizeConsentPostErrorBody](alphaai/errors/oauth_authorize_consent_oauth_authorize_consent_post_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_authorize_oauth_authorize_get(response_type: str, client_id: str, redirect_uri: str, code_challenge: str, code_challenge_method: str, *, scope: str | None = "tools.read", state: str | None = None, handoff: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OauthAuthorizeOauthAuthorizeGetErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `GET` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_authorize_oauth_authorize_get(
-    "some example string", "some example string", "some example string", "some example string", "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthAuthorizeOauthAuthorizeGetErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_authorize_oauth_authorize_get(
-    "some example string", "some example string", "some example string", "some example string", "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthAuthorizeOauthAuthorizeGetErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>response_type</code> | <code>str</code> | Value sent with the request. |
-| <code>client_id</code> | <code>str</code> | Value sent with the request. |
-| <code>redirect_uri</code> | <code>str</code> | Value sent with the request. |
-| <code>code_challenge</code> | <code>str</code> | Value sent with the request. |
-| <code>code_challenge_method</code> | <code>str</code> | Value sent with the request. |
-| <code>scope</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>"tools.read"</code> |
-| <code>state</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>handoff</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [OauthAuthorizeOauthAuthorizeGetErrorBody](alphaai/errors/oauth_authorize_oauth_authorize_get_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[OauthAuthorizeOauthAuthorizeGetErrorBody](alphaai/errors/oauth_authorize_oauth_authorize_get_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_introspect_oauth_introspect_post(content_type: ContentTypeOrStr, token: str, *, x_internal_ts: str | None = None, x_internal_sig: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OauthIntrospectOauthIntrospectPostErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-RFC 7662 introspection — INTERNAL ONLY.
-
-Per RFC 7662 §2.1 this endpoint must authenticate the caller. We require
-an HMAC over `f'{ts}:{token}'` using `MCP_BACKEND_SHARED_SECRET` in
-headers `X-Internal-Sig` + `X-Internal-Ts`. Public OAuth clients are
-expected to use the JWT directly (audience/issuer validation gives them
-everything they need); this endpoint exists for the backend's own use.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_introspect_oauth_introspect_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthIntrospectOauthIntrospectPostErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_introspect_oauth_introspect_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthIntrospectOauthIntrospectPostErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>content_type</code> | <code>[ContentTypeOrStr](alphaai/models/enums/content_type.py)</code> | Value sent with the request. |
-| <code>token</code> | <code>str</code> | Value sent with the request. |
-| <code>x_internal_ts</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>x_internal_sig</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [OauthIntrospectOauthIntrospectPostErrorBody](alphaai/errors/oauth_introspect_oauth_introspect_post_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[OauthIntrospectOauthIntrospectPostErrorBody](alphaai/errors/oauth_introspect_oauth_introspect_post_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_register_oauth_register_post(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `POST` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_register_oauth_register_post()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_register_oauth_register_post()
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type RawError
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [RawError](alphaai/core/results.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[RawError](alphaai/core/results.py)</code>
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_revoke_oauth_revoke_post(content_type: ContentTypeOrStr, token: str, *, client_id: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OauthRevokeOauthRevokePostErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `POST` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_revoke_oauth_revoke_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthRevokeOauthRevokePostErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_revoke_oauth_revoke_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED, "some example string"
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthRevokeOauthRevokePostErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>content_type</code> | <code>[ContentTypeOrStr](alphaai/models/enums/content_type.py)</code> | Value sent with the request. |
-| <code>token</code> | <code>str</code> | Value sent with the request. |
-| <code>client_id</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [OauthRevokeOauthRevokePostErrorBody](alphaai/errors/oauth_revoke_oauth_revoke_post_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[OauthRevokeOauthRevokePostErrorBody](alphaai/errors/oauth_revoke_oauth_revoke_post_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
-
-</dd>
-</dl>
-
-</dd>
-</dl>
-
-</details>
-
-<details>
-<summary><code>def oauth_token_oauth_token_post(content_type: ContentTypeOrStr, *, grant_type: str | None = None, code: str | None = None, code_verifier: str | None = None, redirect_uri: str | None = None, refresh_token: str | None = None, client_id: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OauthTokenOauthTokenPostErrorBody]</code></summary>
-
-<dl>
-<dd>
-
-### Description
-
-<dl>
-<dd>
-
-Send a `POST` request.
-
-</dd>
-</dl>
-
-### Usage
-
-<dl>
-<dd>
-
-**Sync**
-
-```python
-result = client.o_auth.with_raw_response.oauth_token_oauth_token_post(ContentType.APPLICATION_X_WWW_FORM_URLENCODED)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthTokenOauthTokenPostErrorBody
-```
-
-**Async**
-
-```python
-result = await async_client.o_auth.with_raw_response.oauth_token_oauth_token_post(
-    ContentType.APPLICATION_X_WWW_FORM_URLENCODED
-)
-match result:
-    case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
-    case Failure(error=error):
-        ...  # TODO: Handle 'error' of type OauthTokenOauthTokenPostErrorBody
-```
-
-</dd>
-</dl>
-
-### Parameters
-
-<dl>
-<dd>
-
-| Name | Type | Description |
-| --- | --- | --- |
-| <code>content_type</code> | <code>[ContentTypeOrStr](alphaai/models/enums/content_type.py)</code> | Value sent with the request. |
-| <code>grant_type</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>code</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>code_verifier</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>redirect_uri</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>refresh_token</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>client_id</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
-
-</dd>
-</dl>
-
-### Response
-
-<dl>
-<dd>
-
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;Any, [OauthTokenOauthTokenPostErrorBody](alphaai/errors/oauth_token_oauth_token_post_error.py)&#93;</code>
-
-**On `Success`**: `payload` is <code>Any</code> -- Successful Response
-
-**On `Failure`**: `error` is <code>[OauthTokenOauthTokenPostErrorBody](alphaai/errors/oauth_token_oauth_token_post_error.py)</code>
-
-Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
-
-| Status | `error` is |
-| --- | --- |
-| 422 | <code>[HttpValidationError](alphaai/models/http_validation_error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2448,10 +1283,10 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 
 ## Radar
 
-> Source: [Radar](alphaai/apis/radar.py)
+> Source: [Radar](alphai/apis/radar.py)
 
 <details>
-<summary><code>def get_radar_snapshot(*, window: WindowGetRadarSnapshotOrStr | None = None, scope: ScopeGetRadarSnapshotOrStr | None = None, market: MarketGetRadarSnapshotOrStr | None = None, ticker: str | None = None, tickers: str | None = None, search: str | None = None, sort: Sort2GetRadarSnapshotOrStr | None = None, order: OrderGetRadarSnapshotOrStr | None = None, sentiment: Sentiment1GetRadarSnapshotOrStr | None = None, min_z: float | None = None, limit: int | None = 50, offset: int | None = 0, cursor: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[SnapshotPreviewDto, GetRadarSnapshotErrorBody]</code></summary>
+<summary><code>def get_radar_snapshot(*, window: WindowOrStr | None = Window._24H, scope: ScopeOrStr | None = Scope.MARKET, market: MarketOrStr | None = Market.ALL, ticker: str | None = "", tickers: str | None = "", search: str | None = "", sort: SortAlphAiRestRadarApiOrStr | None = SortAlphAiRestRadarApi.SCORE, order: OrderOrStr | None = Order.DESC, sentiment: SentimentAlphAiRestRadarApiOrStr | None = SentimentAlphAiRestRadarApi.ALL, min_z: float | None = None, limit: int | None = 50, offset: int | None = 0, cursor: str | None = "", request_options: RequestOptionsOrDict | None = None) -> ApiResult[SnapshotPreviewDto, GetRadarSnapshotErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -2503,20 +1338,20 @@ match result:
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>window</code> | <code>[WindowGetRadarSnapshotOrStr](alphaai/models/enums/window_get_radar_snapshot.py) \| None</code> | Window ending at as_of, not at wall-clock now.<br>**Default**: <code>None</code> |
-| <code>scope</code> | <code>[ScopeGetRadarSnapshotOrStr](alphaai/models/enums/scope_get_radar_snapshot.py) \| None</code> | market scans all tickers without a tier ticker cap. watchlist requires authentication and reads only the caller's existing saved symbols, matched exactly. An empty list returns no results. Existing watchlist entitlements apply (default Free 10, Basic/Pro unlimited); no separate Radar allowance.<br>**Default**: <code>None</code> |
-| <code>market</code> | <code>[MarketGetRadarSnapshotOrStr](alphaai/models/enums/market_get_radar_snapshot.py) \| None</code> | Filter within the selected scope; international includes all intl:* markets.<br>**Default**: <code>None</code> |
-| <code>ticker</code> | <code>str \| None</code> | One exact ticker, case-insensitive. No alias expansion. Mutually exclusive with tickers.<br>**Default**: <code>None</code> |
-| <code>tickers</code> | <code>str \| None</code> | Comma-separated exact symbols, case-insensitive. No tier ticker cap; request text is bounded to 16384 characters. Applied within scope, so it never bypasses watchlist ownership.<br>**Default**: <code>None</code> |
-| <code>search</code> | <code>str \| None</code> | Case-insensitive ticker substring for interactive search. Separate from exact ticker selection.<br>**Default**: <code>None</code> |
-| <code>sort</code> | <code>[Sort2GetRadarSnapshotOrStr](alphaai/models/enums/sort2_get_radar_snapshot.py) \| None</code> | score, stories (total), model_stories, sentiment or sentiment_change (current minus prior window). Missing values last; ties use total story count then ticker.<br>**Default**: <code>None</code> |
-| <code>order</code> | <code>[OrderGetRadarSnapshotOrStr](alphaai/models/enums/order_get_radar_snapshot.py) \| None</code> | asc or desc (default). Missing metrics always remain last.<br>**Default**: <code>None</code> |
-| <code>sentiment</code> | <code>[Sentiment1GetRadarSnapshotOrStr](alphaai/models/enums/sentiment1_get_radar_snapshot.py) \| None</code> | all, positive (>0.15), negative (<-0.15), mixed (inclusive -0.15 through 0.15). Null metrics match only all.<br>**Default**: <code>None</code> |
+| <code>window</code> | <code>[WindowOrStr](alphai/models/enums/window.py) \| None</code> | Window ending at as_of, not at wall-clock now.<br>**Default**: <code>Window._24H</code> |
+| <code>scope</code> | <code>[ScopeOrStr](alphai/models/enums/scope.py) \| None</code> | market scans all tickers without a tier ticker cap. watchlist requires authentication and reads only the caller's existing saved symbols, matched exactly. An empty list returns no results. Existing watchlist entitlements apply (default Free 10, Basic/Pro unlimited); no separate Radar allowance.<br>**Default**: <code>Scope.MARKET</code> |
+| <code>market</code> | <code>[MarketOrStr](alphai/models/enums/market.py) \| None</code> | Filter within the selected scope; international includes all intl:* markets.<br>**Default**: <code>Market.ALL</code> |
+| <code>ticker</code> | <code>str \| None</code> | One exact ticker, case-insensitive. No alias expansion. Mutually exclusive with tickers.<br>**Default**: <code>""</code> |
+| <code>tickers</code> | <code>str \| None</code> | Comma-separated exact symbols, case-insensitive. No tier ticker cap; request text is bounded to 16384 characters. Applied within scope, so it never bypasses watchlist ownership.<br>**Default**: <code>""</code> |
+| <code>search</code> | <code>str \| None</code> | Case-insensitive ticker substring for interactive search. Separate from exact ticker selection.<br>**Default**: <code>""</code> |
+| <code>sort</code> | <code>[SortAlphAiRestRadarApiOrStr](alphai/models/enums/sort_alph_ai_rest_radar_api.py) \| None</code> | score, stories (total), model_stories, sentiment or sentiment_change (current minus prior window). Missing values last; ties use total story count then ticker.<br>**Default**: <code>SortAlphAiRestRadarApi.SCORE</code> |
+| <code>order</code> | <code>[OrderOrStr](alphai/models/enums/order.py) \| None</code> | asc or desc (default). Missing metrics always remain last.<br>**Default**: <code>Order.DESC</code> |
+| <code>sentiment</code> | <code>[SentimentAlphAiRestRadarApiOrStr](alphai/models/enums/sentiment_alph_ai_rest_radar_api.py) \| None</code> | all, positive (>0.15), negative (<-0.15), mixed (inclusive -0.15 through 0.15). Null metrics match only all.<br>**Default**: <code>SentimentAlphAiRestRadarApi.ALL</code> |
 | <code>min_z</code> | <code>float \| None</code> | Minimum descriptive activity score, not a confirmed candidate filter.<br>**Default**: <code>None</code> |
 | <code>limit</code> | <code>int \| None</code> | Page size only, never a tier ticker cap. Follow next_cursor with the same filters and page size.<br>**Default**: <code>50</code> |
 | <code>offset</code> | <code>int \| None</code> | Legacy zero-based pagination without snapshot pinning. Prefer cursor; cannot combine a nonzero offset with cursor.<br>**Default**: <code>0</code> |
-| <code>cursor</code> | <code>str \| None</code> | Opaque signed next_cursor or previous_cursor. Pins the complete snapshot, filters, tier and watchlist membership/owner. A changed context, removed snapshot or replaced content returns 409; restart without cursor. Never edit the token.<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>cursor</code> | <code>str \| None</code> | Opaque signed next_cursor or previous_cursor. Pins the complete snapshot, filters, tier and watchlist membership/owner. A changed context, removed snapshot or replaced content returns 409; restart without cursor. Never edit the token.<br>**Default**: <code>""</code> |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -2526,18 +1361,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[SnapshotPreviewDto](alphaai/models/snapshot_preview_dto.py), [GetRadarSnapshotErrorBody](alphaai/errors/get_radar_snapshot_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[SnapshotPreviewDto](alphai/models/snapshot_preview_dto.py), [GetRadarSnapshotErrorBody](alphai/errors/get_radar_snapshot_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[SnapshotPreviewDto](alphaai/models/snapshot_preview_dto.py)</code> -- Eligible snapshot and effective access rules
+**On `Success`**: `payload` is <code>[SnapshotPreviewDto](alphai/models/snapshot_preview_dto.py)</code> -- Eligible snapshot and effective access rules
 
-**On `Failure`**: `error` is <code>[GetRadarSnapshotErrorBody](alphaai/errors/get_radar_snapshot_error.py)</code>
+**On `Failure`**: `error` is <code>[GetRadarSnapshotErrorBody](alphai/errors/get_radar_snapshot_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 401, 404, 409, 429, 503 | <code>[RawError](alphaai/core/results.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 401, 404, 409, 429, 503 | <code>[RawError](alphai/core/results.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2549,7 +1384,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 
 ## Stories
 
-> Source: [Stories](alphaai/apis/stories.py)
+> Source: [Stories](alphai/apis/stories.py)
 
 <details>
 <summary><code>def get_api_stories(*, cursor: str | None = None, page_size: int | None = 20, request_options: RequestOptionsOrDict | None = None) -> ApiResult[StoriesPage, GetApiStoriesErrorBody]</code></summary>
@@ -2617,7 +1452,7 @@ match result:
 | --- | --- | --- |
 | <code>cursor</code> | <code>str \| None</code> | Opaque cursor from a prior response's `next_cursor`. Omit for the newest page.<br>**Default**: <code>None</code> |
 | <code>page_size</code> | <code>int \| None</code> | Stories per page, 1 to 50 on every tier (default 20). `limit` is accepted as an alias.<br>**Default**: <code>20</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -2627,19 +1462,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[StoriesPage](alphaai/models/stories_page.py), [GetApiStoriesErrorBody](alphaai/errors/get_api_stories_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[StoriesPage](alphai/models/stories_page.py), [GetApiStoriesErrorBody](alphai/errors/get_api_stories_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[StoriesPage](alphaai/models/stories_page.py)</code> -- A page of stories.
+**On `Success`**: `payload` is <code>[StoriesPage](alphai/models/stories_page.py)</code> -- A page of stories.
 
-**On `Failure`**: `error` is <code>[GetApiStoriesErrorBody](alphaai/errors/get_api_stories_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiStoriesErrorBody](alphai/errors/get_api_stories_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 403, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 404 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 403, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2650,7 +1485,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_stories_by_story_id(story_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ApiStoriesResponse, GetApiStoriesByStoryIdErrorBody]</code></summary>
+<summary><code>def get_api_stories_by_story_id(story_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[StoryLookup, GetApiStoriesByStoryIdErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -2708,7 +1543,7 @@ publishers.
 result = client.stories.with_raw_response.get_api_stories_by_story_id("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ApiStoriesResponse
+        ...  # TODO: Handle 'payload' of type StoryLookup
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GetApiStoriesByStoryIdErrorBody
 ```
@@ -2719,7 +1554,7 @@ match result:
 result = await async_client.stories.with_raw_response.get_api_stories_by_story_id("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ApiStoriesResponse
+        ...  # TODO: Handle 'payload' of type StoryLookup
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GetApiStoriesByStoryIdErrorBody
 ```
@@ -2735,7 +1570,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>story_id</code> | <code>str</code> | A story id — the `story_id` of any article row, or an id from `/api/stories/`. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -2745,19 +1580,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[ApiStoriesResponse](alphaai/models/api_stories_response.py), [GetApiStoriesByStoryIdErrorBody](alphaai/errors/get_api_stories_by_story_id_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[StoryLookup](alphai/models/story_lookup.py), [GetApiStoriesByStoryIdErrorBody](alphai/errors/get_api_stories_by_story_id_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ApiStoriesResponse](alphaai/models/api_stories_response.py)</code> -- The lookup — `found`, `merged` or `not_a_story`.
+**On `Success`**: `payload` is <code>[StoryLookup](alphai/models/story_lookup.py)</code> -- The lookup — `found`, `merged` or `not_a_story`.
 
-**On `Failure`**: `error` is <code>[GetApiStoriesByStoryIdErrorBody](alphaai/errors/get_api_stories_by_story_id_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiStoriesByStoryIdErrorBody](alphai/errors/get_api_stories_by_story_id_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 403, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 403, 429 | <code>[Error](alphai/models/error.py)</code> |
+| 404 | <code>[RawError](alphai/core/results.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2832,7 +1667,7 @@ match result:
 | <code>story_id</code> | <code>str</code> | Value sent with the request. |
 | <code>cursor</code> | <code>str \| None</code> | Opaque cursor from a prior response's `next_cursor`. Omit for the first (oldest) page.<br>**Default**: <code>None</code> |
 | <code>page_size</code> | <code>int \| None</code> | Articles per page, 1 to 50 on every tier (default 50). `limit` is accepted as an alias.<br>**Default**: <code>50</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -2842,19 +1677,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[StoryMaterials](alphaai/models/story_materials.py), [GetApiStoriesByStoryIdMaterialsErrorBody](alphaai/errors/get_api_stories_by_story_id_materials_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[StoryMaterials](alphai/models/story_materials.py), [GetApiStoriesByStoryIdMaterialsErrorBody](alphai/errors/get_api_stories_by_story_id_materials_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[StoryMaterials](alphaai/models/story_materials.py)</code> -- A page of the story's articles, oldest first.
+**On `Success`**: `payload` is <code>[StoryMaterials](alphai/models/story_materials.py)</code> -- A page of the story's articles, oldest first.
 
-**On `Failure`**: `error` is <code>[GetApiStoriesByStoryIdMaterialsErrorBody](alphaai/errors/get_api_stories_by_story_id_materials_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiStoriesByStoryIdMaterialsErrorBody](alphai/errors/get_api_stories_by_story_id_materials_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 404 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2930,7 +1765,7 @@ match result:
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -2940,19 +1775,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[TopStories](alphaai/models/top_stories.py), [GetApiStoriesTopErrorBody](alphaai/errors/get_api_stories_top_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[TopStories](alphai/models/top_stories.py), [GetApiStoriesTopErrorBody](alphai/errors/get_api_stories_top_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[TopStories](alphaai/models/top_stories.py)</code> -- Ranked stories, strongest first.
+**On `Success`**: `payload` is <code>[TopStories](alphai/models/top_stories.py)</code> -- Ranked stories, strongest first.
 
-**On `Failure`**: `error` is <code>[GetApiStoriesTopErrorBody](alphaai/errors/get_api_stories_top_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiStoriesTopErrorBody](alphai/errors/get_api_stories_top_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| 404 | <code>[RawError](alphai/core/results.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -2964,7 +1799,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 
 ## Symbols
 
-> Source: [Symbols](alphaai/apis/symbols.py)
+> Source: [Symbols](alphai/apis/symbols.py)
 
 <details>
 <summary><code>def get_api_symbols(*, limit: int | None = None, offset: int | None = 0, search: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[Symbol], GetApiSymbolsErrorBody]</code></summary>
@@ -3022,7 +1857,7 @@ match result:
 | <code>limit</code> | <code>int \| None</code> | Return at most this many symbols. Omit for the full list.<br>**Default**: <code>None</code> |
 | <code>offset</code> | <code>int \| None</code> | Skip this many symbols from the start of the list.<br>**Default**: <code>0</code> |
 | <code>search</code> | <code>str \| None</code> | Resolve a query to matching symbols: ticker-prefix, company-name substring, or the company's brand name where that differs from its registered name (`search=spacex` returns `SPCX`, registered as SPACE EXPLORATION TECHNOLOGIES CORP). Case-insensitive; exact ticker, exact name and brand matches rank above prefix and substring matches, and within the same level a company ranks above a fund (`search=jpmorgan` lists `JPM` before `JEPI`). Useful for finding the canonical form of a name (`search=bitcoin` returns `BTC-USD`).<br>**Default**: <code>None</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3032,19 +1867,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;list&#91;[Symbol](alphaai/models/symbol.py)&#93;, [GetApiSymbolsErrorBody](alphaai/errors/get_api_symbols_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;list&#91;[Symbol](alphai/models/symbol.py)&#93;, [GetApiSymbolsErrorBody](alphai/errors/get_api_symbols_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>list&#91;[Symbol](alphaai/models/symbol.py)&#93;</code> -- List of active symbols.
+**On `Success`**: `payload` is <code>list&#91;[Symbol](alphai/models/symbol.py)&#93;</code> -- List of active symbols.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsErrorBody](alphaai/errors/get_api_symbols_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsErrorBody](alphai/errors/get_api_symbols_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3108,7 +1943,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Ticker symbol. US equities are bare (`AAPL`); cryptocurrencies use the `<SYM>-USD` form (`BTC-USD`); foreign listings use the Yahoo suffix (`VOD.L`). |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3118,18 +1953,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[Symbol](alphaai/models/symbol.py), [GetApiSymbolsByTickerErrorBody](alphaai/errors/get_api_symbols_by_ticker_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[Symbol](alphai/models/symbol.py), [GetApiSymbolsByTickerErrorBody](alphai/errors/get_api_symbols_by_ticker_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[Symbol](alphaai/models/symbol.py)</code> -- Symbol with extended metadata. Resolves delisted symbols too: check `status`, and `renamed_to` for the successor ticker when the company continues under a new symbol.
+**On `Success`**: `payload` is <code>[Symbol](alphai/models/symbol.py)</code> -- Symbol with extended metadata. Resolves delisted symbols too: check `status`, and `renamed_to` for the successor ticker when the company continues under a new symbol.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerErrorBody](alphaai/errors/get_api_symbols_by_ticker_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerErrorBody](alphai/errors/get_api_symbols_by_ticker_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3210,7 +2045,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Accepts the same ticker forms as the symbol detail endpoint. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3220,19 +2055,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[TickerEarningsHistory](alphaai/models/ticker_earnings_history.py), [GetApiSymbolsByTickerEarningsErrorBody](alphaai/errors/get_api_symbols_by_ticker_earnings_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[TickerEarningsHistory](alphai/models/ticker_earnings_history.py), [GetApiSymbolsByTickerEarningsErrorBody](alphai/errors/get_api_symbols_by_ticker_earnings_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[TickerEarningsHistory](alphaai/models/ticker_earnings_history.py)</code> -- The ticker's earnings reads. An empty `reports` array is a normal answer, not an error: it means no read has been published yet.
+**On `Success`**: `payload` is <code>[TickerEarningsHistory](alphai/models/ticker_earnings_history.py)</code> -- The ticker's earnings reads. An empty `reports` array is a normal answer, not an error: it means no read has been published yet.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerEarningsErrorBody](alphaai/errors/get_api_symbols_by_ticker_earnings_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerEarningsErrorBody](alphai/errors/get_api_symbols_by_ticker_earnings_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 404 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3243,7 +2078,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_symbols_by_ticker_earnings_latest(ticker: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ApiSymbolsEarningsLatestResponse, GetApiSymbolsByTickerEarningsLatestErrorBody]</code></summary>
+<summary><code>def get_api_symbols_by_ticker_earnings_latest(ticker: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[LatestEarningsPointer, GetApiSymbolsByTickerEarningsLatestErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -3273,7 +2108,7 @@ class returns the read filed under the issuer's primary class.
 result = client.symbols.with_raw_response.get_api_symbols_by_ticker_earnings_latest("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ApiSymbolsEarningsLatestResponse
+        ...  # TODO: Handle 'payload' of type LatestEarningsPointer
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GetApiSymbolsByTickerEarningsLatestErrorBody
 ```
@@ -3284,7 +2119,7 @@ match result:
 result = await async_client.symbols.with_raw_response.get_api_symbols_by_ticker_earnings_latest("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ApiSymbolsEarningsLatestResponse
+        ...  # TODO: Handle 'payload' of type LatestEarningsPointer
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GetApiSymbolsByTickerEarningsLatestErrorBody
 ```
@@ -3300,7 +2135,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Accepts the same ticker forms as the symbol detail endpoint. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3310,19 +2145,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[ApiSymbolsEarningsLatestResponse](alphaai/models/api_symbols_earnings_latest_response.py), [GetApiSymbolsByTickerEarningsLatestErrorBody](alphaai/errors/get_api_symbols_by_ticker_earnings_latest_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[LatestEarningsPointer](alphai/models/latest_earnings_pointer.py), [GetApiSymbolsByTickerEarningsLatestErrorBody](alphai/errors/get_api_symbols_by_ticker_earnings_latest_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ApiSymbolsEarningsLatestResponse](alphaai/models/api_symbols_earnings_latest_response.py)</code> -- The ticker's most recent earnings read pointer.
+**On `Success`**: `payload` is <code>[LatestEarningsPointer](alphai/models/latest_earnings_pointer.py)</code> -- The ticker's most recent earnings read pointer.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerEarningsLatestErrorBody](alphaai/errors/get_api_symbols_by_ticker_earnings_latest_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerEarningsLatestErrorBody](alphai/errors/get_api_symbols_by_ticker_earnings_latest_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 404 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3389,7 +2224,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Accepts the same ticker forms as the symbol detail endpoint: bare crypto names resolve to their `<SYM>-USD` listing, and delisted or renamed symbols stay addressable. Crypto and foreign listings have no Form 4 flow, so they return zeros. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3399,19 +2234,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[TickerInsiderSummary](alphaai/models/ticker_insider_summary.py), [GetApiSymbolsByTickerInsiderSummaryErrorBody](alphaai/errors/get_api_symbols_by_ticker_insider_summary_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[TickerInsiderSummary](alphai/models/ticker_insider_summary.py), [GetApiSymbolsByTickerInsiderSummaryErrorBody](alphai/errors/get_api_symbols_by_ticker_insider_summary_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[TickerInsiderSummary](alphaai/models/ticker_insider_summary.py)</code> -- Insider activity stats for the window. Zeros mean no filings in the window for a real listing; a ticker no symbol owns returns 404 instead.
+**On `Success`**: `payload` is <code>[TickerInsiderSummary](alphai/models/ticker_insider_summary.py)</code> -- Insider activity stats for the window. Zeros mean no filings in the window for a real listing; a ticker no symbol owns returns 404 instead.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerInsiderSummaryErrorBody](alphaai/errors/get_api_symbols_by_ticker_insider_summary_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerInsiderSummaryErrorBody](alphai/errors/get_api_symbols_by_ticker_insider_summary_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3422,7 +2257,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_api_symbols_by_ticker_insider_trades(ticker: str, *, side: Side2GetApiSymbolsByTickerInsiderTradesOrStr | None = None, cursor: str | None = None, page_size: int | None = 20, request_options: RequestOptionsOrDict | None = None) -> ApiResult[TickerInsiderTrades, GetApiSymbolsByTickerInsiderTradesErrorBody]</code></summary>
+<summary><code>def get_api_symbols_by_ticker_insider_trades(ticker: str, *, side: SideGetApiSymbolsByTickerInsiderTradesOrStr | None = SideGetApiSymbolsByTickerInsiderTrades.ALL, cursor: str | None = None, page_size: int | None = 20, request_options: RequestOptionsOrDict | None = None) -> ApiResult[TickerInsiderTrades, GetApiSymbolsByTickerInsiderTradesErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -3497,10 +2332,10 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Accepts the same ticker forms as the symbol detail endpoint: bare crypto names resolve to their `<SYM>-USD` listing, and delisted or renamed symbols stay addressable. Crypto and foreign listings have no Form 4 flow, so they return empty history. |
-| <code>side</code> | <code>[Side2GetApiSymbolsByTickerInsiderTradesOrStr](alphaai/models/enums/side2_get_api_symbols_by_ticker_insider_trades.py) \| None</code> | Filters the paginated `events` list only; the first page's aggregates always cover both sides.<br>**Default**: <code>None</code> |
+| <code>side</code> | <code>[SideGetApiSymbolsByTickerInsiderTradesOrStr](alphai/models/enums/side_get_api_symbols_by_ticker_insider_trades.py) \| None</code> | Filters the paginated `events` list only; the first page's aggregates always cover both sides.<br>**Default**: <code>SideGetApiSymbolsByTickerInsiderTrades.ALL</code> |
 | <code>cursor</code> | <code>str \| None</code> | Opaque keyset cursor from a prior response's `next_cursor`. Omit it for the newest page, the only one carrying the aggregates.<br>**Default**: <code>None</code> |
 | <code>page_size</code> | <code>int \| None</code> | Events per page. Not tier-gated: every tier may request up to 200, so one request can load a chart's whole working set. `limit` is accepted as an alias.<br>**Default**: <code>20</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3510,19 +2345,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[TickerInsiderTrades](alphaai/models/ticker_insider_trades.py), [GetApiSymbolsByTickerInsiderTradesErrorBody](alphaai/errors/get_api_symbols_by_ticker_insider_trades_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[TickerInsiderTrades](alphai/models/ticker_insider_trades.py), [GetApiSymbolsByTickerInsiderTradesErrorBody](alphai/errors/get_api_symbols_by_ticker_insider_trades_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[TickerInsiderTrades](alphaai/models/ticker_insider_trades.py)</code> -- One page of the event history. Empty arrays mean no recorded filings for a real listing; a ticker no symbol owns returns 404 instead.
+**On `Success`**: `payload` is <code>[TickerInsiderTrades](alphai/models/ticker_insider_trades.py)</code> -- One page of the event history. Empty arrays mean no recorded filings for a real listing; a ticker no symbol owns returns 404 instead.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerInsiderTradesErrorBody](alphaai/errors/get_api_symbols_by_ticker_insider_trades_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerInsiderTradesErrorBody](alphai/errors/get_api_symbols_by_ticker_insider_trades_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3589,7 +2424,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Value sent with the request. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3599,19 +2434,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[SymbolPeers](alphaai/models/symbol_peers.py), [GetApiSymbolsByTickerPeersErrorBody](alphaai/errors/get_api_symbols_by_ticker_peers_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[SymbolPeers](alphai/models/symbol_peers.py), [GetApiSymbolsByTickerPeersErrorBody](alphai/errors/get_api_symbols_by_ticker_peers_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[SymbolPeers](alphaai/models/symbol_peers.py)</code> -- Up to ten related tickers. A well-formed but unknown ticker, or one with no peers carrying recent news, returns an empty list.
+**On `Success`**: `payload` is <code>[SymbolPeers](alphai/models/symbol_peers.py)</code> -- Up to ten related tickers. A well-formed but unknown ticker, or one with no peers carrying recent news, returns an empty list.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerPeersErrorBody](alphaai/errors/get_api_symbols_by_ticker_peers_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerPeersErrorBody](alphai/errors/get_api_symbols_by_ticker_peers_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3680,7 +2515,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>ticker</code> | <code>str</code> | Accepts the same ticker forms as the symbol detail endpoint: bare crypto names resolve to their `<SYM>-USD` listing (`DOGE` → `DOGE-USD`; the response echoes the resolved ticker), and delisted or renamed symbols stay addressable. |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3690,19 +2525,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[TickerSentimentSummary](alphaai/models/ticker_sentiment_summary.py), [GetApiSymbolsByTickerSentimentSummaryErrorBody](alphaai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[TickerSentimentSummary](alphai/models/ticker_sentiment_summary.py), [GetApiSymbolsByTickerSentimentSummaryErrorBody](alphai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[TickerSentimentSummary](alphaai/models/ticker_sentiment_summary.py)</code> -- Sentiment counts for the window. Zeros mean a quiet week for a real listing; a ticker no symbol owns returns 404 instead.
+**On `Success`**: `payload` is <code>[TickerSentimentSummary](alphai/models/ticker_sentiment_summary.py)</code> -- Sentiment counts for the window. Zeros mean a quiet week for a real listing; a ticker no symbol owns returns 404 instead.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerSentimentSummaryErrorBody](alphaai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsByTickerSentimentSummaryErrorBody](alphai/errors/get_api_symbols_by_ticker_sentiment_summary_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 404, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 404, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3767,7 +2602,7 @@ match result:
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3777,18 +2612,18 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[SymbolDirectory](alphaai/models/symbol_directory.py), [GetApiSymbolsDirectoryErrorBody](alphaai/errors/get_api_symbols_directory_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[SymbolDirectory](alphai/models/symbol_directory.py), [GetApiSymbolsDirectoryErrorBody](alphai/errors/get_api_symbols_directory_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[SymbolDirectory](alphaai/models/symbol_directory.py)</code> -- Most-active tickers and sector cards.
+**On `Success`**: `payload` is <code>[SymbolDirectory](alphai/models/symbol_directory.py)</code> -- Most-active tickers and sector cards.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsDirectoryErrorBody](alphaai/errors/get_api_symbols_directory_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsDirectoryErrorBody](alphai/errors/get_api_symbols_directory_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
@@ -3859,7 +2694,7 @@ match result:
 | --- | --- | --- |
 | <code>slug</code> | <code>str</code> | Value sent with the request. |
 | <code>page</code> | <code>int \| None</code> | One-based sector page, 500 tickers per page.<br>**Default**: <code>1</code> |
-| <code>request_options</code> | <code>[RequestOptionsOrDict](alphaai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
+| <code>request_options</code> | <code>[RequestOptionsOrDict](alphai/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
 </dl>
@@ -3869,19 +2704,19 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](alphaai/core/results.py)&#91;[SectorSymbols](alphaai/models/sector_symbols.py), [GetApiSymbolsSectorsBySlugErrorBody](alphaai/errors/get_api_symbols_sectors_by_slug_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](alphai/core/results.py)&#91;[SectorSymbols](alphai/models/sector_symbols.py), [GetApiSymbolsSectorsBySlugErrorBody](alphai/errors/get_api_symbols_sectors_by_slug_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[SectorSymbols](alphaai/models/sector_symbols.py)</code> -- The sector and its most-covered tickers.
+**On `Success`**: `payload` is <code>[SectorSymbols](alphai/models/sector_symbols.py)</code> -- The sector and its most-covered tickers.
 
-**On `Failure`**: `error` is <code>[GetApiSymbolsSectorsBySlugErrorBody](alphaai/errors/get_api_symbols_sectors_by_slug_error.py)</code>
+**On `Failure`**: `error` is <code>[GetApiSymbolsSectorsBySlugErrorBody](alphai/errors/get_api_symbols_sectors_by_slug_error.py)</code>
 
 Mapped in first-match order -- an earlier row wins over a later range that also covers the status:
 
 | Status | `error` is |
 | --- | --- |
-| 400, 404 | <code>[RawError](alphaai/core/results.py)</code> |
-| 401, 429 | <code>[Error](alphaai/models/error.py)</code> |
-| anything unmapped | <code>[RawError](alphaai/core/results.py)</code> |
+| 400, 404 | <code>[RawError](alphai/core/results.py)</code> |
+| 401, 429 | <code>[Error](alphai/models/error.py)</code> |
+| anything unmapped | <code>[RawError](alphai/core/results.py)</code> |
 
 </dd>
 </dl>
